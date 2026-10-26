@@ -4,7 +4,7 @@
 
 **Team:** A
 
-## Group Members
+## Team A - Group Members
 
 - Jacob Gainley
 - Rashid Al Marri
