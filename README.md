@@ -15,7 +15,7 @@
 
 ## Journal Entry #1: Setup and Team Charter
 
-Today we...
+Today we created our group's GitHub repository and populated the README with information about our group's Mini-Language Design Project and team charter.
 
 **Team Expectations:**[fill in]
 
