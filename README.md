@@ -22,3 +22,7 @@ let one another know early if we encounter problems.
 We will agree on responsibilities and deadlines for each milestone,
 use GitHub to track our work, and review one another's changes.
 Major design decisions will be discussed as a group.
+
+## Journal Entries
+
+- [Module 2 Grammar Design Reflection](journal/module2.md)
