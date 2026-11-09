@@ -9,3 +9,5 @@ While a program runs, it needs to remember each variable’s current value. The 
 ## Syntax
 #### Syntax:
 Statements execute in order. This example uses the variable, arithmetic, and output syntax described for our language:
+let score = 2 + 3 * 4;
+print(score);
