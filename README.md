@@ -26,3 +26,4 @@ Major design decisions will be discussed as a group.
 ## Journal Entries
 
 - [Module 2 Grammar Design Reflection](journal/module2.md)
+- [Module 3 Grammar Design Reflection](journal/module3.md)
