@@ -1,4 +1,4 @@
-# Imperative Programming Reflection – Christian Faulkner
+# Imperative Programming Reflection – Christian Faulkner , Jacob Gainley
 
 #### Imperative Constructs:
 Our language is designed to support variables, arithmetic expressions, and displaying output. These features let a program give the computer instructions to execute in sequence. We could add `if` for decisions and `while` for repetition as the language develops, but they are not part of the current feature set.
