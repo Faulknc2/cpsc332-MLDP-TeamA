@@ -7,7 +7,7 @@ Our language is designed to support variables, arithmetic expressions, and displ
 While a program runs, it needs to remember each variable’s current value. The interpreter can keep an environment that maps variable names to values. A declaration adds a value, and an assignment can update it so later expressions use the current value.
 
 ## Syntax
-#### Syntax:
 Statements execute in order. This example uses the variable, arithmetic, and output syntax described for our language:
+```
 let score = 2 + 3 * 4;
 print(score);
