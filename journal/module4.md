@@ -1,5 +1,4 @@
 # Object-Oriented Design Reflection – Jacob Gainley
-# Object-Oriented Design Reflection – Jacob Gainley
 
 Our mini-language is intended to be approachable for beginners. Our current design focuses on basic features such as variables, arithmetic operations, and displaying output. Object-oriented programming (OOP) could be a later extension to the language, but adding every OOP feature at once could make the language harder to learn and design.
 
