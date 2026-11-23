@@ -28,4 +28,5 @@ Major design decisions will be discussed as a group.
 - [Module 2 Grammar Design Reflection](journal/module2.md)
 - [Module 3 Imperative Programming Reflection](journal/module3.md)
 - [Module 4 Object-Oriented Design Reflection](journal/module4.md)
+- [Module 5 Functional Programming Reflection](journal/module5.md)
   
